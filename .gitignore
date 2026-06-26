@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Backend data
+backend/app/db/*.db
+backend/app/db/chroma_store/
+backend/.env
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.env
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log

@@ -1,0 +1,15 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+sqlalchemy==2.0.36
+pydantic==2.10.4
+pydantic-settings==2.7.0
+httpx==0.28.1
+python-multipart==0.0.20
+python-dotenv==1.0.1
+
+# NOTE: chromadb (optional semantic search) is intentionally NOT in this file.
+# It requires compiling a C++ extension (chroma-hnswlib) which needs Microsoft
+# C++ Build Tools on Windows, or build-essential on Linux/Mac with no
+# prebuilt wheel available. The app works 100% without it - keyword search
+# covers all search/filter/recommend features. If you want semantic search
+# and are willing to install the C++ build tools, see requirements-optional.txt.

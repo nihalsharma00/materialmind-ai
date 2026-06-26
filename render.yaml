@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: materialmind-ai-backend
+    env: python
+    plan: free
+    rootDir: backend
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: ALLOWED_ORIGINS
+        value: https://materialmind-ai.vercel.app
+      - key: DATABASE_URL
+        value: sqlite:////opt/render/project/src/backend/app/db/materialmind.db
+      - key: CHROMA_DIR
+        value: /opt/render/project/src/backend/app/db/chroma_store
+      - key: OLLAMA_BASE_URL
+        value: http://localhost:11434
+      - key: OLLAMA_MODEL
+        value: llama3
+    healthCheckPath: /api/health

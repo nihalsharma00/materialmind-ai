@@ -1,0 +1,13 @@
+chromadb==0.5.23
+
+# Install this ONLY if you want optional semantic search and have a C++
+# compiler available:
+#   Windows: install "Desktop development with C++" via the Visual Studio
+#            Build Tools installer: https://visualstudio.microsoft.com/visual-cpp-build-tools/
+#   Mac:     xcode-select --install
+#   Linux:   sudo apt install build-essential
+#
+# Then run: pip install -r requirements-optional.txt
+#
+# The app runs fully without this. Keyword-based search, filtering, and
+# the recommendation engine do not depend on chromadb at all.
